@@ -33,11 +33,31 @@ I'm a **B.Tech Computer Science Student at IIIT Vadodara** building at the inter
 <tr>
 <td width="50%">
 
-### 🩺 [MedAgent-X](https://github.com/nivedithabinu/MedAgent-X)
+### 🧾 [ProofLedger](https://github.com/nivedithabinu/ProofLedger)
 
-Enterprise-grade **RAG platform** for clinical research - understands medical documents and answers source-cited queries, generates knowledge graphs and presentation decks using retrieval + generation.
+AI-assisted payment dispute investigation platform featuring a dispute dashboard, rule-based risk signals, evidence tracking, and Gemini-generated investigation summaries. Includes PayPal Sandbox integration; demo data is fictional.
 
-`FastAPI` `Gemini` `RAG` `Python`
+`Next.js` `TypeScript` `Gemini` `PayPal Sandbox`
+
+</td>
+<td width="50%">
+
+### 🛡️ [FSNID — Network Intrusion Detection](https://github.com/nivedithabinu/fsnid-network-security)
+
+Research-based Network Intrusion Detection pipeline combining **TMG-GAN minority-class balancing** with **β-VAE feature selection** and an MLP classifier. Evaluated on NSL-KDD through a five-configuration ablation study; reduces features from 41 to 10 in the proposed configuration.
+
+`Python` `PyTorch` `TMG-GAN` `β-VAE`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 💻 [Enterprise Compute Optimizer](https://github.com/nivedithabinu/enterprise-compute-optimizer)
+
+Full-stack optimization pipeline using a custom **NumPy genetic algorithm** to maximize Mac fleet Geekbench performance under a budget constraint. Tracks optimization parameters, metrics, and fleet artifacts with MLflow.
+
+`NumPy` `Flask` `React` `MLflow`
 
 </td>
 <td width="50%">
@@ -47,26 +67,6 @@ Enterprise-grade **RAG platform** for clinical research - understands medical do
 FPGA-based surveillance system built from scratch in **Verilog HDL** — implements a finite state machine driving LEDs, buzzer, and a seven-segment display for real-time alerts.
 
 `Verilog` `FPGA` `Vivado`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🎂 [AgeCraft](https://github.com/nivedithabinu/AgeCraft)
-
-Interactive age-analytics dashboard with a terminal-inspired UI - multi-section stats, style theming, and a custom dark aesthetic built in vanilla JS.
-
-`HTML` `CSS` `JavaScript`
-
-</td>
-<td width="50%">
-
-### 💼 [Citi Technology Job Simulation](https://github.com/nivedithabinu/Citi-Technology-Software-Development)
-
-Forage-based enterprise simulation - modeled credit risk with **XGBoost**, built a Java/Gradle backend with queue-based market data ingestion, and rendered a real-time JavaFX chart.
-
-`Java` `XGBoost` `Gradle`
 
 </td>
 </tr>
