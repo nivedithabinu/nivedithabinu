@@ -22,7 +22,7 @@
 I'm a **B.Tech Computer Science Student at IIIT Vadodara** building at the intersection of **Machine Learning, Data Science, and Agentic AI systems**.
 
 - 🧠 Focused on **Retrieval-Augmented Generation (RAG)**, applied ML, and agent-based architectures
-- 📊 500+ problems solved across LeetCode, CodeChef, Codeforces & GeeksforGeeks
+- 📊 600+ problems solved across LeetCode, CodeChef, Codeforces & GeeksforGeeks
 - 🎯 Currently deepening my full-stack skills to ship ML products end-to-end, not just notebooks
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:302B63,100:24243E&height=6&section=header"/>
