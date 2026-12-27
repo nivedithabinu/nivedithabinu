@@ -13,6 +13,11 @@
 
 <a href="https://leetcode.com/u/niveditha_binu/">
 <img src="https://img.shields.io/badge/LeetCode-00465?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://niveditha-binu.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-SS4R2?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,100:302B63&height=6&section=header"/>
