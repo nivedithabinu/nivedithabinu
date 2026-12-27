@@ -16,7 +16,7 @@
 </a>
 
 <a href="https://niveditha-binu.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-SS4R2?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-005477?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 </div>
 
